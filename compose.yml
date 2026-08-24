@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: budgeting
+      POSTGRES_USER: budgeting
+      POSTGRES_PASSWORD: budgeting
+    ports:
+      - "5433:5432"
+    volumes:
+      - budgeting-postgres-data:/var/lib/postgresql/data
+    labels:
+      org.springframework.boot.ignore: true
+
+volumes:
+  budgeting-postgres-data:
