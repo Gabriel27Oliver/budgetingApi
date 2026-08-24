@@ -207,7 +207,3 @@ O desafio pede pelo menos uma melhoria simples e bem explicada. Este projeto inc
 - **Enum vs. texto livre** — trocar `category` de `String` para um `enum` (`TransactionCategory`) trouxe consistência, mas também exigiu decidir a lista completa de valores (incluindo categorias de receita, que eu tinha esquecido na primeira versão).
 
 ---
-
-## Autor
-
-Roneido — Desafio de Projeto Spring AI, trilha DIO.
